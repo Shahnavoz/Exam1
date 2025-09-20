@@ -1,0 +1,14 @@
+C:\Users\Shahnavoz\Desktop\C#-September\Exam1\bin\Debug\net9.0\Exam1.exe
+C:\Users\Shahnavoz\Desktop\C#-September\Exam1\bin\Debug\net9.0\Exam1.deps.json
+C:\Users\Shahnavoz\Desktop\C#-September\Exam1\bin\Debug\net9.0\Exam1.runtimeconfig.json
+C:\Users\Shahnavoz\Desktop\C#-September\Exam1\bin\Debug\net9.0\Exam1.dll
+C:\Users\Shahnavoz\Desktop\C#-September\Exam1\bin\Debug\net9.0\Exam1.pdb
+C:\Users\Shahnavoz\Desktop\C#-September\Exam1\obj\Debug\net9.0\Exam1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Shahnavoz\Desktop\C#-September\Exam1\obj\Debug\net9.0\Exam1.AssemblyInfoInputs.cache
+C:\Users\Shahnavoz\Desktop\C#-September\Exam1\obj\Debug\net9.0\Exam1.AssemblyInfo.cs
+C:\Users\Shahnavoz\Desktop\C#-September\Exam1\obj\Debug\net9.0\Exam1.csproj.CoreCompileInputs.cache
+C:\Users\Shahnavoz\Desktop\C#-September\Exam1\obj\Debug\net9.0\Exam1.dll
+C:\Users\Shahnavoz\Desktop\C#-September\Exam1\obj\Debug\net9.0\refint\Exam1.dll
+C:\Users\Shahnavoz\Desktop\C#-September\Exam1\obj\Debug\net9.0\Exam1.pdb
+C:\Users\Shahnavoz\Desktop\C#-September\Exam1\obj\Debug\net9.0\Exam1.genruntimeconfig.cache
+C:\Users\Shahnavoz\Desktop\C#-September\Exam1\obj\Debug\net9.0\ref\Exam1.dll
